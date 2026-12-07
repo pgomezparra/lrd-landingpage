@@ -28,6 +28,7 @@
               :maxDate="new Date()"
               :clearable="false"
               :dark="theme === 'dark'"
+              teleport
             />
           </div>
           <div class="form-group">

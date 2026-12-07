@@ -77,6 +77,7 @@
             :maxDate="new Date()"
             :clearable="false"
             :dark="theme === 'dark'"
+            teleport
           />
         </div>
       </div>
